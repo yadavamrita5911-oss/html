@@ -1,0 +1,15 @@
+basic structure of html====
+<html>
+<head></head>
+<body></body>
+</html>
+=====================
+tags of head section
+<title></title>
+<script></script>
+<noscript></noscript>
+<meta/>
+<base/>
+<command></command>
+<link>
+<style></style>
